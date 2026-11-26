@@ -1,0 +1,201 @@
+:root {
+  --bg: #0a192f;
+  --text: #f1faee;
+  --muted: #f8fafcc1;
+  --button: #facc15;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0px; padding: 0px;
+}
+
+body{
+    background-color: var(--bg); color: var(--text);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+header{
+    padding: 10px; background: var(--bg);
+    position: fixed; min-width: 100%; z-index: 30;
+    box-shadow: 8px 20px 20px rgba(0, 0, 0, 0.144);
+}
+
+nav{
+    display: flex; justify-content: space-between;
+    padding:20px 50px ; align-items: center; 
+}
+
+.logo { 
+    font-weight: 800; text-decoration: none; 
+}
+
+.logo:hover{
+   color: var(--button);
+}
+
+.links {
+    display: flex; list-style: none; 
+}
+
+.links a { 
+    text-decoration: none; color: var(--muted); 
+    transition: 0.6s; padding: 10px;
+}
+
+.links a:hover { 
+    color: var(--button); transform: scale(1.1);
+}
+
+a { 
+    color: inherit; 
+}
+
+.spacer{
+    padding: 30px;
+}
+
+.hero{
+    display: flex; justify-content: center; padding: 0 70px;
+    min-height: 90vh; flex-direction: column; gap: 16px;
+}
+
+.hero h1 { 
+    font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.0; max-width: 16ch; 
+}
+
+.hero p{
+    color: var(--button); font-weight: 700;
+}
+
+a button{
+    padding: 15px 25px; border: none; border-radius: 8px;
+    background: var(--button); color: var(--text); font-weight: 600;
+    cursor: pointer; transition: 1s;
+}
+
+a button:hover{
+    background: var(--text); color: var(--button); box-shadow: 3px 8px var(--button);
+}
+
+.about{
+    padding: 64px 80px; gap: 32px; display: flex;
+}
+
+.about img { 
+    min-width: 35%; height: auto;
+    display: block; border-start-end-radius: 10px;
+}
+
+.about h1{
+    font-size: 2rem; margin-bottom: 24px; color: var(--button);
+    border-bottom: 2px solid red; min-width: 30%;
+}
+
+.abt{
+    margin: 5px 3%;
+}
+
+.abt p{
+    font-weight: 500;
+}
+
+.skills{
+    padding: 64px 80px; 
+}
+
+.D-skills{
+    display: flex; flex-wrap: wrap; gap: 12px; list-style: none;
+    justify-content: center;
+}
+
+.skills h1{
+    text-align: center;
+}
+
+.skills li{
+    border-left: 1.8px solid green; padding: 5px 8px;
+    font-weight: bold; margin: 10px 0px;
+}
+
+.skills-1, .skills-2, .skills-3, .skills-4{
+    border: 3px solid #facc15; padding: 20px 30px; margin-top: 30px ;
+}
+
+.second{
+    margin:0px 50px;
+}
+
+.projects{
+    padding: 64px 80px;
+}
+
+.projects-cards{
+    display: flex; gap: 20px; padding-top: 30px;
+}
+
+.card {
+   border: 1px solid var(--muted); cursor: pointer;
+   border-radius: 16px; padding: 24px; transition: 1s;
+}
+
+.card:hover{
+    transform: translateY(-4px); border: 1px solid var(--button);
+}
+
+.card div{
+    background: rgba(51, 51, 221, 0.103); font-weight: bold; font-size: 38px;
+    width: 36%; min-height: 120px; border-radius: 300%; display: flex; cursor: pointer;
+    align-items: center; justify-content: center; transition: 0.6s;
+    margin-bottom: 20px; box-shadow: 4px 8px 9px rgba(240, 89, 200, 0.427);
+}
+
+.card h2, p{
+    padding: 5px;
+}
+
+.card div:hover{
+    border: 8px solid var(--button); color: white;
+    transform: rotate(360deg);
+}
+
+.Contact{
+    background:#facc159a; padding: 35px;
+}
+
+.contact-form {
+    display: grid; gap: 10px; max-width: 520px; 
+    padding: 35px;
+}
+
+.contact-form input, .contact-form textarea{
+
+  border: 1px solid black;
+  border-radius: 10px; padding: 20px;
+}
+
+.form-btn{
+    background: #0a192f; padding: 20px; border: none;
+    border-radius: 10px; color: var(--muted); font-weight: 600;
+    cursor: pointer; transition: 1.5s;
+}
+
+.form-btn:hover{
+    background: var(--text); color: #0c1e39;
+    border: 1px var(--bg); box-shadow: 8px 20px 20px #0c1e39;
+}
+
+footer{
+    background: rgba(22, 22, 22, 0.833); padding: 10px 20px; color: var(--muted); text-align: center;
+}
+
+footer span{
+    color: #facc15;
+}
+
+@media (min-width: 768px) {
+  .about { grid-template-columns: 1fr 2fr; }
+
+  .projects { grid-template-columns: repeat(3, 1fr); }
+
+}
